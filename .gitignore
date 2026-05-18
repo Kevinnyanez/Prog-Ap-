@@ -1,0 +1,11 @@
+# Maven / Java
+target/
+*.log
+
+# IDEs
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
