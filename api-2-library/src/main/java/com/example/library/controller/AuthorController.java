@@ -13,6 +13,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/api-2/authors")
 @RequiredArgsConstructor
+@CrossOrigin(origins = "*")
 public class AuthorController {
 
     private final AuthorService authorService;
